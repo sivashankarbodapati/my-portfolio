@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Siva Shankar Bodapati's personal portfolio">
+    <meta name="description" content="Siva Shankar Bodapati - Full Stack Developer Portfolio">
     <title>Siva Shankar Bodapati | Portfolio</title>
 
     <style>
@@ -45,7 +45,7 @@
 
         header {
             background: #0b1020;
-            border-bottom: 1px solid #29334b;
+            border-bottom: 1px solid var(--border);
             position: sticky;
             top: 0;
             z-index: 100;
@@ -63,7 +63,6 @@
             font-size: 25px;
             font-weight: bold;
             color: var(--teal);
-            white-space: nowrap;
         }
 
         nav ul {
@@ -86,7 +85,7 @@
             padding: 55px 0;
         }
 
-        .tagline {
+        .tagline, .section-label {
             color: var(--teal);
             text-transform: uppercase;
             letter-spacing: 2px;
@@ -114,12 +113,12 @@
             display: flex;
             flex-wrap: wrap;
             gap: 15px;
-            margin-top: 28px;
+            margin-top: 25px;
         }
 
         .btn {
             display: inline-block;
-            padding: 12px 20px;
+            padding: 10px 18px;
             border-radius: 8px;
             border: 1px solid var(--blue);
             font-weight: bold;
@@ -185,14 +184,6 @@
             scroll-margin-top: 80px;
         }
 
-        .section-label {
-            color: var(--teal);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-size: 13px;
-            font-weight: bold;
-        }
-
         .section-title {
             font-size: 34px;
             margin: 8px 0 25px;
@@ -237,7 +228,7 @@
 
         .projects {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 20px;
         }
 
@@ -288,7 +279,7 @@
         .education-grid,
         .cert-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 18px;
         }
 
@@ -306,10 +297,6 @@
             margin-top: 12px;
             color: var(--teal);
             font-weight: bold;
-        }
-
-        .cert-grid {
-            grid-template-columns: repeat(2, 1fr);
         }
 
         .contact-grid {
@@ -334,7 +321,7 @@
         footer {
             padding: 25px 0;
             text-align: center;
-            border-top: 1px solid #29334b;
+            border-top: 1px solid var(--border);
             color: var(--muted);
         }
 
@@ -349,10 +336,6 @@
             .grid-two,
             .contact-grid {
                 grid-template-columns: 1fr;
-            }
-
-            .projects {
-                grid-template-columns: 1fr 1fr;
             }
 
             .education-grid {
@@ -392,6 +375,7 @@
     <div class="container">
         <nav>
             <a href="#home" class="logo">SIVA.</a>
+
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -406,10 +390,14 @@
 </header>
 
 <main>
+
     <!-- HOME -->
     <section class="container hero" id="home">
+
         <div>
-            <div class="tagline">Computer Science Graduate · 2026 · Full Stack Learner</div>
+            <div class="tagline">
+                Computer Science Graduate · 2026 · Full Stack Developer
+            </div>
 
             <h1>
                 Hi, I'm Siva Shankar
@@ -417,84 +405,99 @@
             </h1>
 
             <p>
-                I'm a Computer Science and Engineering graduate currently learning
-                Full Stack Development with Generative AI through coaching.
-                I have completed HTML and CSS and am currently learning Python
-                packages. I am interested in web development, Flutter mobile
-                applications, and UI/UX design.
+                I'm a Computer Science and Engineering graduate with
+                knowledge of Python, HTML, CSS, JavaScript, Bootstrap
+                and React.js. I have completed frontend development
+                training and Python programming. Currently, I am
+                learning Django and building practical projects.
+                I am interested in Full Stack Development and
+                Generative AI.
             </p>
 
             <div class="buttons">
-                <a href="#projects" class="btn primary">Explore My Projects ↗</a>
-                <a href="#contact" class="btn">Contact Me</a>
+                <a href="#projects" class="btn primary">
+                    Explore My Projects ↗
+                </a>
+
+                <a href="#contact" class="btn">
+                    Contact Me
+                </a>
             </div>
         </div>
 
         <div class="profile">
             <div class="avatar">SB</div>
+
             <h2>Siva Shankar Bodapati</h2>
-            <p>Full Stack Learner · Flutter · UI/UX Design</p>
+            <p>Python Full Stack Developer · Frontend Developer</p>
 
             <div class="stats">
                 <div class="stat">
                     <small>Degree</small>
                     <strong>B.Tech CSE</strong>
                 </div>
+
                 <div class="stat">
                     <small>Graduation</small>
                     <strong>2026</strong>
                 </div>
+
                 <div class="stat">
                     <small>CGPA</small>
                     <strong>6.96 / 10</strong>
                 </div>
+
                 <div class="stat">
                     <small>Location</small>
                     <strong>India</strong>
                 </div>
             </div>
         </div>
+
     </section>
 
     <!-- ABOUT -->
     <section id="about">
         <div class="container">
+
             <div class="section-label">Get to know me</div>
             <h2 class="section-title">About Me</h2>
 
             <div class="grid-two">
+
                 <div class="card">
                     <p class="muted">
-                        I'm a recent Computer Science and Engineering graduate
-                        from Aditya Engineering College. I am currently attending
-                        coaching in Full Stack Development with Generative AI.
-                        I have completed HTML and CSS and am learning Python
-                        packages. I also have basic knowledge of C, Python,
-                        and Flutter, with an interest in web development,
-                        mobile application development, and UI/UX design.
+                        I'm a Computer Science and Engineering graduate
+                        from Aditya Engineering College. I have completed
+                        training in HTML, CSS, Bootstrap, JavaScript and
+                        React.js. I have also completed Python programming
+                        and am currently learning Django as part of my
+                        Full Stack Development with Generative AI training.
                     </p>
 
                     <br>
 
                     <p class="muted">
-                        My academic projects include a movie ticket booking
-                        app concept, a Flutter learning platform, and an
-                        AI-based video understanding and translation tool.
-                        I also have customer support experience, handling
-                        queries, resolving issues, and maintaining records.
+                        I have developed a Student Management System
+                        using HTML, CSS, JavaScript and LocalStorage.
+                        I have also created my personal portfolio website.
+                        My other academic project work includes Flutter
+                        application concepts and an AI-based video
+                        understanding tool concept.
                     </p>
 
                     <br>
 
                     <p class="muted">
-                        I'm looking for entry-level opportunities where I can
-                        improve my skills, learn from experienced people, and
-                        contribute to a team.
+                        I'm looking for entry-level opportunities where
+                        I can improve my technical skills, learn from
+                        experienced developers and contribute to a team.
                     </p>
                 </div>
 
                 <div class="card">
                     <h3>Personal Strengths</h3>
+
                     <div class="skills">
                         <span class="skill">Communication</span>
                         <span class="skill">Problem-solving</span>
@@ -504,6 +507,7 @@
                         <span class="skill">Customer Support</span>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -511,57 +515,73 @@
     <!-- SKILLS -->
     <section id="skills">
         <div class="container">
+
             <div class="section-label">My toolkit</div>
             <h2 class="section-title">Technical Skills</h2>
 
             <div class="grid-two">
+
                 <div class="card">
+
                     <h3>Programming Languages</h3>
                     <div class="skills">
-                        <span class="skill">Python - Basic</span>
-                        <span class="skill">C - Basic</span>
-                        <span class="skill">Dart / Flutter</span>
+                        <span class="skill">Python</span>
+                        <span class="skill">C</span>
+                        <span class="skill">JavaScript</span>
                     </div>
 
                     <br>
 
-                    <h3>Web Technologies</h3>
+                    <h3>Frontend Development</h3>
                     <div class="skills">
-                        <span class="skill">HTML - Completed</span>
-                        <span class="skill">CSS - Completed</span>
-                        <span class="skill">Full Stack Development - Learning</span>
-                        <span class="skill">Generative AI - Learning</span>
+                        <span class="skill">HTML5</span>
+                        <span class="skill">CSS3</span>
+                        <span class="skill">Bootstrap</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">React.js</span>
                     </div>
 
                     <br>
 
-                    <h3>Tools and Design</h3>
+                    <h3>Backend Development</h3>
                     <div class="skills">
-                        <span class="skill">Android Studio</span>
+                        <span class="skill">Python</span>
+                        <span class="skill">Django - Learning</span>
+                    </div>
+
+                    <br>
+
+                    <h3>Tools and Technologies</h3>
+                    <div class="skills">
                         <span class="skill">GitHub</span>
-                        <span class="skill">UI/UX Design</span>
-                        <span class="skill">Database Basics</span>
+                        <span class="skill">PyCharm</span>
+                        <span class="skill">VS Code</span>
+                        <span class="skill">LocalStorage</span>
                         <span class="skill">Firebase Basics</span>
+                        <span class="skill">UI/UX Design</span>
                     </div>
+
                 </div>
 
                 <div class="card">
                     <h3>Learning and Improving</h3>
+
                     <p class="muted">
-                        I am currently attending Full Stack Development with
-                        Generative AI coaching. I have completed HTML and CSS
-                        and am learning Python packages while strengthening
-                        my programming fundamentals through practice and
-                        hands-on projects.
+                        I have completed frontend development and Python
+                        programming topics. Currently, I am learning
+                        Django and improving my backend development
+                        skills through hands-on practice and projects.
                     </p>
 
                     <div class="skills">
-                        <span class="skill">Python Packages - Learning</span>
-                        <span class="skill">Frontend Development</span>
-                        <span class="skill">Mobile App Concepts</span>
-                        <span class="skill">UI Design</span>
+                        <span class="skill">Frontend Development - Completed</span>
+                        <span class="skill">Python - Completed</span>
+                        <span class="skill">Django - Learning</span>
+                        <span class="skill">Full Stack Development - In Progress</span>
+                        <span class="skill">Generative AI - In Progress</span>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -569,44 +589,128 @@
     <!-- CURRENT TRAINING -->
     <section id="learning">
         <div class="container">
+
             <div class="section-label">My learning journey</div>
             <h2 class="section-title">Current Training</h2>
 
             <div class="card">
-                <h3>Full Stack Development with Generative AI</h3>
+                <h3>Python Full Stack Development with Generative AI</h3>
+
                 <p class="muted">
-                    Currently attending coaching to build practical web
-                    development and programming skills.
+                    I am attending Full Stack Development with Generative AI
+                    training. I have completed frontend technologies and
+                    Python programming. Currently, I am learning Django
+                    and working towards becoming a Full Stack Developer.
                 </p>
 
                 <div class="skills">
                     <span class="skill">HTML - Completed</span>
                     <span class="skill">CSS - Completed</span>
-                    <span class="skill">Python Packages - Learning</span>
-                    <span class="skill">Full Stack Development - In Progress</span>
+                    <span class="skill">Bootstrap - Completed</span>
+                    <span class="skill">JavaScript - Completed</span>
+                    <span class="skill">React.js - Completed</span>
+                    <span class="skill">Python - Completed</span>
+                    <span class="skill">Django - Currently Learning</span>
                     <span class="skill">Generative AI - In Progress</span>
                 </div>
             </div>
+
         </div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects">
         <div class="container">
+
             <div class="section-label">What I've worked on</div>
             <h2 class="section-title">My Projects</h2>
 
             <div class="projects">
+
+                <!-- PERSONAL PORTFOLIO -->
+                <article class="project">
+                    <div class="project-icon">💻</div>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A responsive personal portfolio website to
+                        showcase my profile, technical skills, training,
+                        education and projects.
+                    </p>
+
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                    </div>
+
+                    <div class="buttons">
+                        <a class="btn primary"
+                           href="https://sivashankarbodapati.github.io/my-portfolio/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
+
+                        <a class="btn"
+                           href="https://github.com/sivashankarbodapati/my-portfolio"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub Code ↗
+                        </a>
+                    </div>
+                </article>
+
+                <!-- STUDENT MANAGEMENT SYSTEM -->
+                <article class="project">
+                    <div class="project-icon">🎓</div>
+
+                    <h3>Student Management System</h3>
+
+                    <p>
+                        A web application to manage student records.
+                        Users can add, edit, delete and search student
+                        details. Student information is stored using
+                        LocalStorage.
+                    </p>
+
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">LocalStorage</span>
+                    </div>
+
+                    <div class="buttons">
+                        <a class="btn primary"
+                           href="https://sivashankarbodapati.github.io/Student-Management-System/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
+
+                        <a class="btn"
+                           href="https://github.com/sivashankarbodapati/Student-Management-System"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub Code ↗
+                        </a>
+                    </div>
+                </article>
+
+                <!-- VIDWIZ -->
                 <article class="project">
                     <div class="project-icon">✦</div>
+
                     <h3>VidWiz</h3>
+
                     <p>
                         An AI-based video understanding and translation
-                        tool concept. It converts spoken video content
-                        into text and supports summarization, translation,
-                        and voice output to help users understand videos
-                        in different languages.
+                        tool concept. It focuses on transcription,
+                        summarization, translation and voice output.
                     </p>
+
                     <div class="skills">
                         <span class="skill">AI Concept</span>
                         <span class="skill">Transcription</span>
@@ -614,38 +718,45 @@
                     </div>
                 </article>
 
+                <!-- JUST TICKETS -->
                 <article class="project">
                     <div class="project-icon">🎟</div>
+
                     <h3>Just Tickets</h3>
+
                     <p>
-                        A movie ticket booking app concept inspired by
-                        movie booking platforms. Focused on simple,
-                        user-friendly Flutter screens and exploring
-                        authentication, database, and movie-related features.
+                        A movie ticket booking application concept
+                        inspired by movie booking platforms. Focused
+                        on user-friendly Flutter screens and booking
+                        application features.
                     </p>
+
                     <div class="skills">
                         <span class="skill">Flutter</span>
                         <span class="skill">Dart</span>
                         <span class="skill">UI/UX</span>
-                        <span class="skill">Firebase Basics</span>
                     </div>
                 </article>
 
+                <!-- FLUTTERVERSE -->
                 <article class="project">
                     <div class="project-icon">📱</div>
+
                     <h3>FlutterVerse</h3>
+
                     <p>
-                        A Flutter learning platform with a level-based
-                        learning flow where users unlock topics.
-                        The project includes Firebase Authentication,
-                        Firestore, chatbot, and community discussion concepts.
+                        A Flutter learning platform concept with
+                        level-based learning, Firebase Authentication,
+                        Firestore and community features.
                     </p>
+
                     <div class="skills">
                         <span class="skill">Flutter</span>
                         <span class="skill">Firebase Auth</span>
                         <span class="skill">Firestore</span>
                     </div>
                 </article>
+
             </div>
         </div>
     </section>
@@ -653,11 +764,13 @@
     <!-- EXPERIENCE -->
     <section id="experience">
         <div class="container">
+
             <div class="section-label">Professional background</div>
             <h2 class="section-title">Experience</h2>
 
             <div class="card">
                 <div class="experience-item">
+
                     <h3>Customer Support Executive</h3>
                     <p class="muted">ALL DEGI TECH</p>
 
@@ -666,31 +779,38 @@
                             Handled customer calls and queries and helped
                             resolve customer issues and complaints.
                         </li>
+
                         <li>
                             Explained products and services clearly and
                             answered customer questions.
                         </li>
+
                         <li>
                             Maintained customer records and prepared
                             daily reports.
                         </li>
+
                         <li>
                             Used communication and problem-solving skills
                             to provide customer support.
                         </li>
                     </ul>
+
                 </div>
             </div>
+
         </div>
     </section>
 
     <!-- EDUCATION -->
     <section id="education">
         <div class="container">
+
             <div class="section-label">My qualifications</div>
             <h2 class="section-title">Education</h2>
 
             <div class="education-grid">
+
                 <div class="card">
                     <h3>Aditya Engineering College</h3>
                     <p>Surampalam</p>
@@ -712,6 +832,7 @@
                     <p>School Education</p>
                     <span class="score">CGPA: 9.50 / 10</span>
                 </div>
+
             </div>
         </div>
     </section>
@@ -719,10 +840,12 @@
     <!-- CERTIFICATIONS -->
     <section id="certifications">
         <div class="container">
+
             <div class="section-label">Credentials</div>
             <h2 class="section-title">Certifications</h2>
 
             <div class="cert-grid">
+
                 <div class="card">
                     <h3>✓ Cisco Certification</h3>
                     <p class="muted">C Programming</p>
@@ -742,6 +865,7 @@
                     <h3>✓ IT Specialist Certification</h3>
                     <p class="muted">HTML and CSS</p>
                 </div>
+
             </div>
         </div>
     </section>
@@ -749,16 +873,19 @@
     <!-- CONTACT -->
     <section id="contact">
         <div class="container">
+
             <div class="section-label">Let's connect</div>
             <h2 class="section-title">Contact Me</h2>
 
             <div class="contact-grid">
+
                 <div class="card">
                     <h3>Let's talk about opportunities</h3>
+
                     <p class="muted">
-                        I'm interested in entry-level opportunities,
-                        learning experiences, and collaborations.
-                        Feel free to contact me.
+                        I'm interested in entry-level software development
+                        opportunities, learning experiences and
+                        collaborations. Feel free to contact me.
                     </p>
 
                     <div class="buttons">
@@ -777,13 +904,15 @@
                 </div>
 
                 <div class="card">
+
                     <a class="contact-link"
                        href="mailto:sivashankarbodapati65@gmail.com">
                         <strong>Email</strong><br>
                         sivashankarbodapati65@gmail.com
                     </a>
 
-                    <a class="contact-link" href="tel:+916305638849">
+                    <a class="contact-link"
+                       href="tel:+916305638849">
                         <strong>Phone</strong><br>
                         +91 6305638849
                     </a>
@@ -795,10 +924,21 @@
                         <strong>LinkedIn</strong><br>
                         View my LinkedIn profile
                     </a>
+
+                    <a class="contact-link"
+                       href="https://github.com/sivashankarbodapati"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <strong>GitHub</strong><br>
+                        View my GitHub profile
+                    </a>
+
                 </div>
+
             </div>
         </div>
     </section>
+
 </main>
 
 <footer>
